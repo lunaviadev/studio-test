@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ade3d16dfa92b2d4bb478d433c33648b, type: 3}
+  m_Name: Enemy_Grunt
+  m_EditorClassIdentifier: 
+  bodyMaterial: {fileID: 2100000, guid: fe8a514aed6e8724e8c68c99e2497f7c, type: 2}
+  visualScale: 1
+  maxHealth: 60
+  knockbackTaken: 1
+  staggerSeconds: 0.3
+  moveSpeed: 3.5
+  acceleration: 30
+  attackRadius: 1.8
+  attackTriggerDistance: 1.5
+  windUpSeconds: 0.55
+  recoverSeconds: 0.7
+  damage: 15
+  knockback: 14
+  hitFeel:
+    hitStopSeconds: 0.08
+    cameraShake: 0.45

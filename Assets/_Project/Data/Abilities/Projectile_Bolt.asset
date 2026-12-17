@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28360bda74d61dd4092ff28cad17bd80, type: 3}
+  m_Name: Projectile_Bolt
+  m_EditorClassIdentifier: 
+  displayName: Bolt
+  uiColor: {r: 0.35, g: 0.9, b: 1, a: 1}
+  cooldown: 0.25
+  projectilePrefab: {fileID: 6175845408521048990, guid: 287b6eeb4f957054bacc1dbdde32c38f, type: 3}
+  damage: 12
+  speed: 30
+  range: 20
+  radius: 0.3
+  knockback: 5
+  count: 1
+  spreadDegrees: 30
+  spawnOffset: 0.7
+  hitFeel:
+    hitStopSeconds: 0.025
+    cameraShake: 0.1
